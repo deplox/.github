@@ -1,6 +1,6 @@
 # Deplox
 
-Open-source Laravel packages by [Jonathan Goldman](https://github.com/jonagoldman). They started as code I kept copying between projects, so I pulled them out into packages. All of them target PHP 8.4+ and Laravel 13, are MIT licensed and install with Composer.
+Open-source Laravel packages by [Jona Goldman](https://github.com/jonagoldman). They started as code I kept copying between projects, so I pulled them out into packages. All of them target PHP 8.4+ and Laravel 13, are MIT licensed and install with Composer.
 
 ## Packages
 
